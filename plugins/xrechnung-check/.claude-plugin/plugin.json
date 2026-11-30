@@ -1,0 +1,18 @@
+{
+  "name": "xrechnung-check",
+  "version": "1.0.0",
+  "description": "Validates German e-invoices (XRechnung, ZUGFeRD / Factur-X) with the official KoSIT rules and explains every finding in plain language.",
+  "author": {
+    "name": "Tim Eiko Neunzig",
+    "email": "tim@ki-katapult.de",
+    "url": "https://plugins.ki-katapult.de"
+  },
+  "homepage": "https://plugins.ki-katapult.de/plugins/xrechnung-check",
+  "privacyPolicyUrl": "https://plugins.ki-katapult.de/privacy",
+  "license": "MIT",
+  "keywords": [
+    "productivity",
+    "germany",
+    "mcp"
+  ]
+}

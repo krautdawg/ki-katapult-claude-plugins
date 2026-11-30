@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "booking-import": {
+      "type": "http",
+      "url": "https://booking-import.ki-katapult.de/claude/mcp"
+    }
+  }
+}

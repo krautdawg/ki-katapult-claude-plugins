@@ -1,0 +1,18 @@
+{
+  "name": "booking-import",
+  "version": "1.0.0",
+  "description": "Checks and repairs bookings batch files (Buchungsstapel) in DATEV format so a tax firm can import them without rework.",
+  "author": {
+    "name": "Tim Eiko Neunzig",
+    "email": "tim@ki-katapult.de",
+    "url": "https://plugins.ki-katapult.de"
+  },
+  "homepage": "https://plugins.ki-katapult.de/plugins/booking-import",
+  "privacyPolicyUrl": "https://plugins.ki-katapult.de/privacy",
+  "license": "MIT",
+  "keywords": [
+    "productivity",
+    "germany",
+    "mcp"
+  ]
+}

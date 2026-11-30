@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shift-roster": {
+      "type": "http",
+      "url": "https://shift-roster.ki-katapult.de/claude/mcp"
+    }
+  }
+}

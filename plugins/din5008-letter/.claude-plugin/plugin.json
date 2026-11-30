@@ -1,0 +1,18 @@
+{
+  "name": "din5008-letter",
+  "version": "1.0.0",
+  "description": "Lays out business letters to DIN 5008 (form A or B) as PDF and DOCX so the address fits a window envelope.",
+  "author": {
+    "name": "Tim Eiko Neunzig",
+    "email": "tim@ki-katapult.de",
+    "url": "https://plugins.ki-katapult.de"
+  },
+  "homepage": "https://plugins.ki-katapult.de/plugins/din5008-letter",
+  "privacyPolicyUrl": "https://plugins.ki-katapult.de/privacy",
+  "license": "MIT",
+  "keywords": [
+    "productivity",
+    "germany",
+    "mcp"
+  ]
+}

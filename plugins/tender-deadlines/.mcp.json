@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tender-deadlines": {
+      "type": "http",
+      "url": "https://tender-deadlines.ki-katapult.de/claude/mcp"
+    }
+  }
+}

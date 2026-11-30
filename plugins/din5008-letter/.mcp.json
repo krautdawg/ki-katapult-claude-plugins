@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "din5008-letter": {
+      "type": "http",
+      "url": "https://din5008-letter.ki-katapult.de/claude/mcp"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "einvoice-create",
+  "version": "1.0.0",
+  "description": "Creates validated German e-invoices from invoice data in the chat, as XRechnung XML (UBL or CII) or as a ZUGFeRD PDF in profile EN 16931.",
+  "author": {
+    "name": "Tim Eiko Neunzig",
+    "email": "tim@ki-katapult.de",
+    "url": "https://plugins.ki-katapult.de"
+  },
+  "homepage": "https://plugins.ki-katapult.de/plugins/einvoice-create",
+  "privacyPolicyUrl": "https://plugins.ki-katapult.de/privacy",
+  "license": "MIT",
+  "keywords": [
+    "productivity",
+    "germany",
+    "mcp"
+  ]
+}

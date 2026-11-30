@@ -1,0 +1,18 @@
+{
+  "name": "holiday-calendar",
+  "version": "1.0.0",
+  "description": "Builds validated .ics calendars that skip the public and school holidays of a German state, Austria or Switzerland.",
+  "author": {
+    "name": "Tim Eiko Neunzig",
+    "email": "tim@ki-katapult.de",
+    "url": "https://plugins.ki-katapult.de"
+  },
+  "homepage": "https://plugins.ki-katapult.de/plugins/holiday-calendar",
+  "privacyPolicyUrl": "https://plugins.ki-katapult.de/privacy",
+  "license": "MIT",
+  "keywords": [
+    "productivity",
+    "germany",
+    "mcp"
+  ]
+}

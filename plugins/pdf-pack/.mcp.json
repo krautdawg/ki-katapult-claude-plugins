@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pdf-pack": {
+      "type": "http",
+      "url": "https://pdf-pack.ki-katapult.de/claude/mcp"
+    }
+  }
+}

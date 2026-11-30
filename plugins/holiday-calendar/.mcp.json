@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "holiday-calendar": {
+      "type": "http",
+      "url": "https://holiday-calendar.ki-katapult.de/claude/mcp"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "pdf-pack",
+  "version": "1.0.0",
+  "description": "Bundles mixed files into one portal-ready PDF in the right order, with page numbers and bookmarks, under a size limit and optionally as validated PDF/A-2b.",
+  "author": {
+    "name": "Tim Eiko Neunzig",
+    "email": "tim@ki-katapult.de",
+    "url": "https://plugins.ki-katapult.de"
+  },
+  "homepage": "https://plugins.ki-katapult.de/plugins/pdf-pack",
+  "privacyPolicyUrl": "https://plugins.ki-katapult.de/privacy",
+  "license": "MIT",
+  "keywords": [
+    "productivity",
+    "germany",
+    "mcp"
+  ]
+}

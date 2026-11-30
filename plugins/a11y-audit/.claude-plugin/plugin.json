@@ -1,0 +1,18 @@
+{
+  "name": "a11y-audit",
+  "version": "1.0.0",
+  "description": "Automated accessibility check (WCAG 2.1 A/AA) of one public web page in a real browser, with findings mapped to WCAG success criteria, a BFSG scope estimate and a PDF report.",
+  "author": {
+    "name": "Tim Eiko Neunzig",
+    "email": "tim@ki-katapult.de",
+    "url": "https://plugins.ki-katapult.de"
+  },
+  "homepage": "https://plugins.ki-katapult.de/plugins/a11y-audit",
+  "privacyPolicyUrl": "https://plugins.ki-katapult.de/privacy",
+  "license": "MIT",
+  "keywords": [
+    "productivity",
+    "germany",
+    "mcp"
+  ]
+}

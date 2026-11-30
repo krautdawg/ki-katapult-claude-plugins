@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "travel-expenses": {
+      "type": "http",
+      "url": "https://travel-expenses.ki-katapult.de/claude/mcp"
+    }
+  }
+}

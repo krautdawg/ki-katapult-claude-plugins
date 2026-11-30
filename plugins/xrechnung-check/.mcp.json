@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xrechnung-check": {
+      "type": "http",
+      "url": "https://xrechnung-check.ki-katapult.de/claude/mcp"
+    }
+  }
+}

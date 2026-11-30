@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "einvoice-create": {
+      "type": "http",
+      "url": "https://einvoice-create.ki-katapult.de/claude/mcp"
+    }
+  }
+}
