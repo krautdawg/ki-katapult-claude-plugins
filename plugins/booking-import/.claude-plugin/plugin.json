@@ -7,7 +7,12 @@
     "email": "tim@ki-katapult.de",
     "url": "https://plugins.ki-katapult.de"
   },
+  "displayName": "Bookkeeping Import Check",
   "homepage": "https://plugins.ki-katapult.de/plugins/booking-import",
+  "repository": "https://github.com/krautdawg/ki-katapult-claude-plugins",
+  "documentationUrl": "https://plugins.ki-katapult.de/plugins/booking-import",
+  "supportUrl": "https://plugins.ki-katapult.de/support",
+  "termsOfServiceUrl": "https://plugins.ki-katapult.de/terms",
   "privacyPolicyUrl": "https://plugins.ki-katapult.de/privacy",
   "license": "MIT",
   "keywords": [

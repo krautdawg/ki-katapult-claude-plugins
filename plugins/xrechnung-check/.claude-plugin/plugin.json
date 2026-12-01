@@ -7,7 +7,12 @@
     "email": "tim@ki-katapult.de",
     "url": "https://plugins.ki-katapult.de"
   },
+  "displayName": "XRechnung Validator",
   "homepage": "https://plugins.ki-katapult.de/plugins/xrechnung-check",
+  "repository": "https://github.com/krautdawg/ki-katapult-claude-plugins",
+  "documentationUrl": "https://plugins.ki-katapult.de/plugins/xrechnung-check",
+  "supportUrl": "https://plugins.ki-katapult.de/support",
+  "termsOfServiceUrl": "https://plugins.ki-katapult.de/terms",
   "privacyPolicyUrl": "https://plugins.ki-katapult.de/privacy",
   "license": "MIT",
   "keywords": [
