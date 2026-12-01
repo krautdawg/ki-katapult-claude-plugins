@@ -30,7 +30,7 @@ Tools that read files take the file content (text, or base64 for binary files) o
 
 ## Not professional advice
 
-Results are automated checks and calculations based on the published rules. They are not tax, legal or other professional advice. For decisions about your own case, ask a tax adviser, lawyer or other qualified professional.
+Results are automated checks and calculations based on published rules. They are not tax, legal or other professional advice. For decisions about your own case, ask a tax adviser, lawyer or other qualified professional.
 
 ## Links
 
