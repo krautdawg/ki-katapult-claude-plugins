@@ -29,6 +29,10 @@ Up to 10 files per request. Uploaded files are not stored, and generated PDFs ar
 
 Tools that read files take the file content (text, or base64 for binary files) or an HTTPS link to the file. Files attached in the chat are not passed to MCP servers.
 
+## Not professional advice
+
+Results are automated checks and calculations based on the published rules. They are not tax, legal or other professional advice. For decisions about your own case, ask a tax adviser, lawyer or other qualified professional.
+
 ## Links
 
 - Website: https://plugins.ki-katapult.de/plugins/xrechnung-check
