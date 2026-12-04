@@ -10,70 +10,70 @@
   "plugins": [
     {
       "name": "xrechnung-check",
-      "source": "./plugins/xrechnung-check",
+      "source": "./bundles/xrechnung-check",
       "description": "Validates German e-invoices (XRechnung, ZUGFeRD / Factur-X) with the official KoSIT rules and explains every finding in plain language.",
       "version": "1.0.0",
       "category": "productivity"
     },
     {
       "name": "din5008-letter",
-      "source": "./plugins/din5008-letter",
+      "source": "./bundles/din5008-letter",
       "description": "Lays out business letters to DIN 5008 (form A or B) as PDF and DOCX so the address fits a window envelope.",
       "version": "1.0.0",
       "category": "productivity"
     },
     {
       "name": "holiday-calendar",
-      "source": "./plugins/holiday-calendar",
+      "source": "./bundles/holiday-calendar",
       "description": "Builds validated .ics calendars that skip the public and school holidays of a German state, Austria or Switzerland.",
       "version": "1.0.0",
       "category": "productivity"
     },
     {
       "name": "pdf-pack",
-      "source": "./plugins/pdf-pack",
+      "source": "./bundles/pdf-pack",
       "description": "Bundles mixed files into one portal-ready PDF in the right order, with page numbers and bookmarks, under a size limit and optionally as validated PDF/A-2b.",
       "version": "1.0.0",
       "category": "productivity"
     },
     {
       "name": "einvoice-create",
-      "source": "./plugins/einvoice-create",
+      "source": "./bundles/einvoice-create",
       "description": "Creates validated German e-invoices from invoice data in the chat, as XRechnung XML (UBL or CII) or as a ZUGFeRD PDF in profile EN 16931.",
       "version": "1.0.0",
       "category": "productivity"
     },
     {
       "name": "shift-roster",
-      "source": "./plugins/shift-roster",
+      "source": "./bundles/shift-roster",
       "description": "Checks German shift rosters against the listed ArbZG rules and exports per-employee calendars and printable rosters.",
       "version": "1.0.0",
       "category": "productivity"
     },
     {
       "name": "travel-expenses",
-      "source": "./plugins/travel-expenses",
+      "source": "./bundles/travel-expenses",
       "description": "Calculates German travel expenses with the official per-diem and mileage rates and creates a PDF and CSV report for your records or your employer.",
       "version": "1.0.0",
       "category": "productivity"
     },
     {
       "name": "booking-import",
-      "source": "./plugins/booking-import",
+      "source": "./bundles/booking-import",
       "description": "Checks and repairs bookings batch files (Buchungsstapel) in DATEV format so a tax firm can import them without rework.",
       "version": "1.0.0",
       "category": "productivity"
     },
     {
       "name": "tender-deadlines",
-      "source": "./plugins/tender-deadlines",
+      "source": "./bundles/tender-deadlines",
       "description": "Checks German public contracts against the EU thresholds and calculates the minimum VgV deadlines with holiday-aware dates, as a list, calendar file and PDF timeline.",
       "version": "1.0.0",
       "category": "productivity"
     },
     {
       "name": "a11y-audit",
-      "source": "./plugins/a11y-audit",
+      "source": "./bundles/a11y-audit",
       "description": "Automated accessibility check (WCAG 2.1 A/AA) of one public web page in a real browser, with findings mapped to WCAG success criteria, a BFSG scope estimate and a PDF report.",
       "version": "1.0.0",
       "category": "productivity"
